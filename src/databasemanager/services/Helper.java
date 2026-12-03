@@ -6,6 +6,7 @@
 package databasemanager.services;
 
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 import java.time.LocalTime;
 
 /**
@@ -61,6 +62,58 @@ public class Helper {
                             sb.append(chars.charAt(idx));
                      }
                      return sb.toString();
+              }
+
+       }
+
+       public static interface DateTimeParser {
+
+// --- Add these protected helpers to GenericService ---
+              public default java.time.LocalDate toLocalDate(Object value) {
+                     if ( value == null ) {
+                            return null;
+                     }
+                     if ( value instanceof java.time.LocalDate ) {
+                            return (java.time.LocalDate) value;
+                     }
+                     if ( value instanceof java.sql.Date ) {
+                            return ((java.sql.Date) value).toLocalDate();
+                     }
+                     if ( value instanceof String ) {
+                            try {
+                                   return java.time.LocalDate.parse((String) value);
+                            } catch ( Exception e ) {
+                                   return null;
+                            }
+                     }
+                     return null;
+              }
+
+
+              public default java.time.LocalTime toLocalTime(Object value) {
+                     if ( value == null ) {
+                            return null;
+                     }
+                     if ( value instanceof java.time.LocalTime ) {
+                            return (java.time.LocalTime) value;
+                     }
+                     if ( value instanceof java.sql.Time ) {
+                            return ((java.sql.Time) value).toLocalTime();
+                     }
+                     if ( value instanceof String ) {
+                            try {
+                                   return java.time.LocalTime.parse((String) value);
+                            } catch ( Exception e ) {
+                                   return null;
+                            }
+                     }
+                     return null;
+              }
+
+
+              public default LocalDateTime toLocalDateTime(Object obj) {
+                     String str = obj.toString();
+                     return LocalDateTime.parse(str);
               }
 
        }
