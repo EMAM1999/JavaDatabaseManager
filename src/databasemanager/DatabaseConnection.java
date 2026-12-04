@@ -28,6 +28,9 @@ public class DatabaseConnection {
               try {
                      connection = DriverManager.getConnection("jdbc:sqlite:" + filePath);
                      connection.setAutoCommit(true);
+                     try ( java.sql.Statement st = connection.createStatement() ) {
+                            st.execute("PRAGMA foreign_keys = ON");
+                     }
               } catch ( SQLException e ) {
                      throw new ConnectionException("Error establishing database connection: " + e.getMessage());
               }
