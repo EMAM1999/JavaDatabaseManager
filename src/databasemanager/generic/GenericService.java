@@ -120,7 +120,7 @@ public class GenericService<T extends BaseEntity> implements Helper.DateTimePars
               repository.rollbackTransaction();
        }
 
-       public <T> T inTransaction(Work<T> work) throws Exception {
+       public T inTransaction(Work<T> work) throws Exception {
               beginTransaction();
               try {
                      T result = work.run();
