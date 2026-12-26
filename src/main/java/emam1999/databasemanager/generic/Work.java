@@ -3,17 +3,15 @@
  To change this template file, choose Tools | Templates
  and open the template in the editor.
  */
-package databasemanager.generic.extraction;
+package emam1999.databasemanager.generic;
 
 /**
 
  @author MOHAMMED
  */
-public interface Extractable {
+@FunctionalInterface
+public interface Work<T extends Object> {
 
-       public String extractHeader();
-
-
-       public String extractValue();
+       public T run()throws Exception;
 
 }

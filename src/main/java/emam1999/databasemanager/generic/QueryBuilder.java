@@ -1,4 +1,4 @@
-package databasemanager.generic;
+package emam1999.databasemanager.generic;
 
 import java.sql.SQLException;
 import java.util.ArrayList;

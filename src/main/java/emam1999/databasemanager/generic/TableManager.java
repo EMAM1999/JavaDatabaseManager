@@ -1,7 +1,7 @@
-package databasemanager.generic;
+package emam1999.databasemanager.generic;
 
-import databasemanager.exceptions.ConnectionException;
-import databasemanager.generic.annotations.DbForeignKey;
+import emam1999.databasemanager.exceptions.ConnectionException;
+import emam1999.databasemanager.generic.annotations.DbForeignKey;
 import java.lang.reflect.Field;
 import java.sql.Connection;
 import java.util.*;

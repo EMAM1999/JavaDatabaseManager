@@ -1,4 +1,4 @@
-package databasemanager.generic.annotations;
+package emam1999.databasemanager.generic.annotations;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;

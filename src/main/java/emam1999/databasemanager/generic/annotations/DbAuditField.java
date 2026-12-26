@@ -1,6 +1,6 @@
-package databasemanager.generic.annotations;
+package emam1999.databasemanager.generic.annotations;
 
-import databasemanager.generic.enums.AuditFieldType;
+import emam1999.databasemanager.generic.enums.AuditFieldType;
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;

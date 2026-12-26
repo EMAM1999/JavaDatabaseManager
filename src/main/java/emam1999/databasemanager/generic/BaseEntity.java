@@ -1,9 +1,9 @@
-package databasemanager.generic;
+package emam1999.databasemanager.generic;
 
-import databasemanager.generic.annotations.DbAuditField;
-import databasemanager.generic.annotations.DbField;
-import databasemanager.generic.enums.AuditFieldType;
-import databasemanager.generic.enums.DataStatus;
+import emam1999.databasemanager.generic.annotations.DbAuditField;
+import emam1999.databasemanager.generic.annotations.DbField;
+import emam1999.databasemanager.generic.enums.AuditFieldType;
+import emam1999.databasemanager.generic.enums.DataStatus;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.LocalTime;

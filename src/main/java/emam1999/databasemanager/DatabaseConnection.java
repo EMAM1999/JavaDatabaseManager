@@ -1,6 +1,6 @@
-package databasemanager;
+package emam1999.databasemanager;
 
-import databasemanager.exceptions.ConnectionException;
+import emam1999.databasemanager.exceptions.ConnectionException;
 import java.nio.file.Files;
 import java.nio.file.Paths;
 import java.sql.Connection;

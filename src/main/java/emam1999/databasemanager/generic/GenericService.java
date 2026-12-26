@@ -1,8 +1,8 @@
-package databasemanager.generic;
+package emam1999.databasemanager.generic;
 
-import databasemanager.exceptions.ConnectionException;
-import databasemanager.generic.enums.DataStatus;
-import databasemanager.utils.Helper;
+import emam1999.databasemanager.exceptions.ConnectionException;
+import emam1999.databasemanager.generic.enums.DataStatus;
+import emam1999.databasemanager.utils.Helper;
 import java.sql.Connection;
 import java.sql.SQLException;
 import java.util.Arrays;

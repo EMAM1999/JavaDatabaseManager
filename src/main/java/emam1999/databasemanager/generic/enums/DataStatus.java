@@ -3,17 +3,12 @@
  To change this template file, choose Tools | Templates
  and open the template in the editor.
  */
-package databasemanager.generic.extraction;
+package emam1999.databasemanager.generic.enums;
 
 /**
 
  @author MOHAMMED
  */
-public class CSV {
-
-//       public Object[] load() {
-//       }
-//       public boolean  save(Object[] data) {
-//       }
-
+public enum DataStatus {
+       DELETED, INACTIVE, ACTIVE
 }

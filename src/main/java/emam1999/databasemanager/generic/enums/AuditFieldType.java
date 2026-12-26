@@ -3,7 +3,7 @@
  To change this template file, choose Tools | Templates
  and open the template in the editor.
  */
-package databasemanager.generic.enums;
+package emam1999.databasemanager.generic.enums;
 
 /**
 

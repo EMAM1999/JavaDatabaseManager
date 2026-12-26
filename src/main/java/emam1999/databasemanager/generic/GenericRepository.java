@@ -1,11 +1,11 @@
-package databasemanager.generic;
+package emam1999.databasemanager.generic;
 
-import databasemanager.exceptions.ConnectionException;
-import databasemanager.generic.annotations.DbAuditField;
-import databasemanager.generic.annotations.DbField;
-import databasemanager.generic.annotations.DbForeignKey;
-import databasemanager.generic.annotations.DbTable;
-import databasemanager.generic.enums.DataStatus;
+import emam1999.databasemanager.exceptions.ConnectionException;
+import emam1999.databasemanager.generic.annotations.DbAuditField;
+import emam1999.databasemanager.generic.annotations.DbField;
+import emam1999.databasemanager.generic.annotations.DbForeignKey;
+import emam1999.databasemanager.generic.annotations.DbTable;
+import emam1999.databasemanager.generic.enums.DataStatus;
 import java.lang.reflect.Field;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Modifier;

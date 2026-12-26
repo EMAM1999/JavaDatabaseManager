@@ -3,12 +3,12 @@
  To change this template file, choose Tools | Templates
  and open the template in the editor.
  */
-package databasemanager.utils;
+package emam1999.databasemanager.utils;
 
-import databasemanager.generic.BaseEntity;
+import emam1999.databasemanager.generic.BaseEntity;
 
-import databasemanager.generic.annotations.DbField;
-import databasemanager.generic.enums.DataStatus;
+import emam1999.databasemanager.generic.annotations.DbField;
+import emam1999.databasemanager.generic.enums.DataStatus;
 
 import java.lang.reflect.Field;
 import java.time.LocalDate;
