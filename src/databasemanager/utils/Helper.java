@@ -3,7 +3,7 @@
  To change this template file, choose Tools | Templates
  and open the template in the editor.
  */
-package databasemanager.services;
+package databasemanager.utils;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
